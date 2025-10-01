@@ -1,0 +1,46 @@
+body {
+    background: #222831;
+
+}
+
+.container {
+    max-width: 1248px;
+}
+
+.navbar {
+    border-bottom: 1px solid gray;
+    padding-bottom: 30px;
+}
+
+.nav-link{
+    color: white;
+    font-size: 18px;
+}
+.creative-text {
+    margin-top: 202px;
+}
+.creative-text h1{
+    font-size: 96px;
+    color: white;
+    font-weight: 700;
+}
+
+span{
+    color: aqua;
+}
+
+button{
+    padding: 12px 32px;
+    background: aqua;
+    border: none;
+    border-radius: 24px;
+    margin-top: 20px;
+}
+
+button:hover{
+    background: black;
+    color: white;
+}
+.nav-link:hover{
+    color: aqua;
+}
